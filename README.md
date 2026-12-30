@@ -10,8 +10,6 @@
 
 I build useful web applications, integrations, and reliable developer workflows.
 
-[LinkedIn](https://www.linkedin.com/in/nahuel-farias/) &nbsp;·&nbsp; [GitHub](https://github.com/nahuelfariasc)
-
 </div>
 
 <br>
@@ -99,7 +97,7 @@ Currently studying computer science fundamentals, including algorithms, data str
 <div align="center">
 
 <a href="https://github.com/nahuelfariasc">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nahuelfariasc&show_icons=true&hide_border=true&bg_color=202132&title_color=9BD9EA&text_color=F7F1F7&icon_color=F1A2BF" alt="Nahuel's GitHub stats">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=nahuelfariasc&show_icons=true&hide_border=true&bg_color=202132&title_color=9BD9EA&text_color=F7F1F7&icon_color=F1A2BF" alt="Nahuel's GitHub stats">
 </a>
 <a href="https://github.com/nahuelfariasc">
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nahuelfariasc&hide_border=true&background=202132&ring=8ECAE6&fire=F1A2BF&currStreakLabel=9BD9EA&sideLabels=9BD9EA&currStreakNum=F7F1F7&sideNums=F7F1F7&dates=666078" alt="Nahuel's GitHub streak">
