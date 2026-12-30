@@ -8,7 +8,7 @@
 <table align="center" cellpadding="3" cellspacing="0" border="0" bgcolor="#F1A2BF">
   <tr>
     <td>
-      <img src="./profile-banner.png" width="860" alt="A developer coding at night with a black-and-white cat, coffee, and mate">
+      <img src="assets/profile-banner.png" width="860" alt="A developer coding at night with a tuxedo cat, coffee, and mate">
     </td>
   </tr>
 </table>
