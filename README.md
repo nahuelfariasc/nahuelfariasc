@@ -1,134 +1,117 @@
-<h1 align="center"><b>Hi, I'm Nahuel Farias</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Nahuel Farias 👋</h1>
 
-I'm a Full Stack Developer with 6+ years of experience in software development and quality assurance, including 4+ years working as a developer.
+<p align="center">
+  <strong>Full Stack Developer · Backend-focused · QA background</strong><br>
+  I build useful web applications, integrations, and reliable developer workflows.
+</p>
 
-My professional experience includes building and maintaining production applications, developing custom WordPress solutions, creating reusable components, integrating third-party services and REST APIs, and managing development workflows from implementation to deployment.
+<table align="center" cellpadding="3" cellspacing="0" border="0" bgcolor="#F1A2BF">
+  <tr>
+    <td>
+      <img src="./profile-banner.png" width="860" alt="A developer coding at night with a black-and-white cat, coffee, and mate">
+    </td>
+  </tr>
+</table>
 
-My main professional background is in PHP, JavaScript, SQL, and web technologies. I'm currently focusing on expanding my backend development skills with Python through academic training and hands-on projects, with an interest in software engineering, databases, and backend architecture.
+<p align="center">
+  💻 Full Stack & backend development&nbsp; · &nbsp;🧪 Quality-minded engineering<br>
+  🐾 A cat nearby · ☕ Coffee · 🧉 Mate
+</p>
 
-I also work with AI-assisted development tools and automation to improve development workflows, debugging, and code quality.
+---
 
-## Professional Focus
+## About me
 
-- Backend development and REST API design.
-- Full Stack application development.
-- Python and software engineering.
-- Relational databases and data modeling.
-- Custom WordPress development and architecture.
-- Third-party integrations and workflow automation.
-- CI/CD, deployment workflows, and Linux infrastructure.
-- AI-assisted development and developer productivity.
+I'm a Full Stack Developer with 6+ years of experience across software development and quality assurance, including 4+ years working as a developer.
 
-## Professional Experience
+I've built and maintained production applications, custom WordPress solutions, reusable components, and REST API integrations. My background is centered on PHP, JavaScript, SQL, and web technologies; I'm currently expanding my backend development skills with Python through academic training and hands-on projects.
 
-- **Full Stack Development:** Building custom web applications, WordPress themes, plugins, reusable components, and business-specific solutions.
-- **Backend Development:** PHP development, business logic, WordPress APIs, database management, and third-party integrations.
-- **Frontend Development:** Responsive interfaces, JavaScript interactions, and implementation of designs from Figma.
-- **Infrastructure & DevOps:** Linux server administration, hosting environments, Docker, DNS, and CI/CD pipelines.
-- **Quality Assurance:** Previous experience as a QA Analyst, including functional and regression testing, bug investigation, and validation.
-- **Technical Leadership:** Main Developer responsibilities, technical decisions, project organization, and collaboration with development teams.
+I care about maintainable software, thoughtful database design, reliable testing, and improving development workflows with automation and AI-assisted tools.
 
-## My Skills
+## What I do
 
-### Languages & Core Technologies
+- **Backend:** PHP, REST APIs, business logic, integrations, and relational data.
+- **Full Stack:** Web applications, reusable components, and responsive interfaces.
+- **WordPress:** Custom themes, plugins, APIs, and WooCommerce solutions.
+- **Quality:** Functional and regression testing, debugging, and validation.
+- **Delivery:** Linux, Docker, CI/CD, hosting, and deployment workflows.
+- **Exploring:** Python, software engineering, and backend architecture.
 
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54">
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-<img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white">
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-</div>
+## Tech stack
 
-### Frontend
+### Languages
 
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-<img src="https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white">
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white">
-<img src="https://img.shields.io/badge/sass-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white">
-<img src="https://img.shields.io/badge/shadcnui-%23000000.svg?style=for-the-badge&logo=shadcnui&logoColor=white">
-</div>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-30343B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-168AAD?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFE08A" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-30343B?style=for-the-badge&logo=postgresql&logoColor=8ECAE6" alt="SQL">
+</p>
 
-### Backend & Databases
+### Web & CMS
 
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-<img src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/mariadb-%23003545.svg?style=for-the-badge&logo=mariadb&logoColor=white">
-<img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white">
-</div>
+<p>
+  <img src="https://img.shields.io/badge/React-30343B?style=for-the-badge&logo=react&logoColor=8ECAE6" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-30343B?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-168AAD?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Sass-C76D98?style=for-the-badge&logo=sass&logoColor=FFFFFF" alt="Sass">
+  <img src="https://img.shields.io/badge/WordPress-168AAD?style=for-the-badge&logo=wordpress&logoColor=FFFFFF" alt="WordPress">
+  <img src="https://img.shields.io/badge/WooCommerce-8E6BBE?style=for-the-badge&logo=woocommerce&logoColor=FFFFFF" alt="WooCommerce">
+</p>
 
-### CMS & E-commerce
+### Data, tools & infrastructure
 
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/wordpress-%23117AC9.svg?style=for-the-badge&logo=wordpress&logoColor=white">
-<img src="https://img.shields.io/badge/woocommerce-%237965AF.svg?style=for-the-badge&logo=woocommerce&logoColor=white">
-<img src="https://img.shields.io/badge/gutenberg-%23077CB2.svg?style=for-the-badge&logo=gutenberg&logoColor=white">
-</div>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL">
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=FFFFFF" alt="MariaDB">
+  <img src="https://img.shields.io/badge/SQLite-168AAD?style=for-the-badge&logo=sqlite&logoColor=FFFFFF" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-E76F51?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git">
+  <img src="https://img.shields.io/badge/Docker-168AAD?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-30343B?style=for-the-badge&logo=linux&logoColor=F4A7C1" alt="Linux">
+  <img src="https://img.shields.io/badge/AWS-30343B?style=for-the-badge&logo=amazonaws&logoColor=8ECAE6" alt="AWS">
+  <img src="https://img.shields.io/badge/GitHub_Actions-168AAD?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions">
+</p>
 
-### Tools, Infrastructure & CI/CD
+### Collaboration & AI-assisted development
 
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/gitlab-%23FC6D26.svg?style=for-the-badge&logo=gitlab&logoColor=white">
-<img src="https://img.shields.io/badge/bitbucket-%230052CC.svg?style=for-the-badge&logo=bitbucket&logoColor=white">
-<img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white">
-<img src="https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/amazon%20aws-%23232F3E.svg?style=for-the-badge&logo=amazonaws&logoColor=white">
-<img src="https://img.shields.io/badge/npm-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white">
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Figma-C76D98?style=for-the-badge&logo=figma&logoColor=FFFFFF" alt="Figma">
+  <img src="https://img.shields.io/badge/HubSpot-E76F51?style=for-the-badge&logo=hubspot&logoColor=FFFFFF" alt="HubSpot">
+  <img src="https://img.shields.io/badge/Make-8E6BBE?style=for-the-badge&logo=make&logoColor=FFFFFF" alt="Make">
+  <img src="https://img.shields.io/badge/OpenAI-30343B?style=for-the-badge&logo=openai&logoColor=8ECAE6" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Claude-C76D98?style=for-the-badge&logo=anthropic&logoColor=FFFFFF" alt="Claude">
+  <img src="https://img.shields.io/badge/OpenCode-30343B?style=for-the-badge&logo=gnometerminal&logoColor=F4A7C1" alt="OpenCode">
+</p>
 
-### Integrations & Automation
-
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/hubspot-%23FF7A59.svg?style=for-the-badge&logo=hubspot&logoColor=white">
-<img src="https://img.shields.io/badge/make-%236D00CC.svg?style=for-the-badge&logo=make&logoColor=white">
-<img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white">
-<img src="https://img.shields.io/badge/clickup-%237B68EE.svg?style=for-the-badge&logo=clickup&logoColor=white">
-<img src="https://img.shields.io/badge/slack-%234A154B.svg?style=for-the-badge&logo=slack&logoColor=white">
-</div>
-
-### AI & Development Tools
-
-<div style="display:flex; gap:10px; flex-wrap:wrap;">
-<img src="https://img.shields.io/badge/openai-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white">
-<img src="https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white">
-<img src="https://img.shields.io/badge/opencode-%23000000.svg?style=for-the-badge&logo=gnometerminal&logoColor=white">
-</div>
-
-I use AI-assisted development tools as part of my daily workflow for coding, debugging, automation, and improving development processes.
+I use AI-assisted development tools for coding, debugging, automation, and improving development processes.
 
 ## Education
 
-**Software Development Technician – IFTS N.º 18**
+**Software Development Technician — IFTS N.º 18**  
+Currently pursuing a degree in Software Development, with coursework in programming, software modeling, relational databases, SQL, software engineering, and Python.
 
-Currently pursuing a degree in Software Development, with coursework in:
-
-- Programming and object-oriented programming.
-- Software modeling and UML.
-- Relational databases and SQL.
-- Software engineering and Python development.
-
-**CS50x – Harvard University**
-
+**CS50x — Harvard University**  
 Currently studying computer science fundamentals, including algorithms, data structures, C, and Python.
 
-## GitHub Stats
+## GitHub activity
 
 <div align="center">
 
-[![](https://github-readme-stats.vercel.app/api?username=nahuelfariasc&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/nahuelfariasc)
-
-[![](https://github-readme-streak-stats.herokuapp.com/?user=nahuelfariasc&theme=material-palenight)](https://github.com/nahuelfariasc)
+<a href="https://github.com/nahuelfariasc">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nahuelfariasc&show_icons=true&theme=material-palenight&hide_border=true&locale=en" alt="Nahuel's GitHub stats">
+</a>
+<a href="https://github.com/nahuelfariasc">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nahuelfariasc&theme=material-palenight&hide_border=true" alt="Nahuel's GitHub streak">
+</a>
 
 </div>
 
 ---
 
-✔ Ask me about anything, I'm happy to help!
-
-[LinkedIn](https://www.linkedin.com/in/nahuel-farias/) · [GitHub](https://github.com/nahuelfariasc)
+<p align="center">
+  <strong>Have a project in mind or want to talk tech?</strong><br>
+  <a href="https://www.linkedin.com/in/nahuel-farias/">LinkedIn</a> ·
+  <a href="https://github.com/nahuelfariasc">GitHub</a>
+</p>
